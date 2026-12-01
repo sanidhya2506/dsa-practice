@@ -612,7 +612,7 @@
 | Day 455| 2026-11-28|Intersection of LL| GFG | [Problem](https://www.geeksforgeeks.org/problems/intersection-of-two-linked-list/1)| ✅ |
 | Day 456| 2026-11-29|Word Search| GFG | [Problem](https://www.geeksforgeeks.org/problems/word-search/1)| ✅ |
 | Day 457| 2026-11-30|Delete Mid of Stack| GFG | [Problem](https://www.geeksforgeeks.org/problems/delete-middle-element-of-a-stack/1)| ✅ |
-
+| Day 458| 2026-12-1|COnvert to Zig-Zag| GFG | [Problem](https://www.geeksforgeeks.org/problems/convert-array-into-zig-zag-fashion1638/1)| ✅ |
 
 
 
