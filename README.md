@@ -614,7 +614,7 @@
 | Day 457| 2026-11-30|Delete Mid of Stack| GFG | [Problem](https://www.geeksforgeeks.org/problems/delete-middle-element-of-a-stack/1)| ✅ |
 | Day 458| 2026-12-1|COnvert to Zig-Zag| GFG | [Problem](https://www.geeksforgeeks.org/problems/convert-array-into-zig-zag-fashion1638/1)| ✅ |
 | Day 459| 2026-12-2|Unique Rows| GFG | [Problem](https://www.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1)| ✅ |
-
+| Day 460| 2026-12-3|Intersection Of 2 Arr| GFG | [Problem](https://www.geeksforgeeks.org/problems/intersection-of-two-sorted-array-1587115620/1)| ✅ |
 
 
 
