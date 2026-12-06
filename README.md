@@ -617,6 +617,7 @@
 | Day 460| 2026-12-3|Intersection Of 2 Arr| GFG | [Problem](https://www.geeksforgeeks.org/problems/intersection-of-two-sorted-array-1587115620/1)| ✅ |
 | Day 461| 2026-12-4|Nth Geeky Number| GFG | [Problem](https://www.geeksforgeeks.org/problems/is-it-fibonacci--170647/1)| ✅ |
 | Day 462| 2026-12-5|Cnt Increasing Subarray| GFG | [Problem](https://www.geeksforgeeks.org/problems/count-increasing-subarrays5301/1)| ✅ |
+| Day 463| 2026-12-6|Queue Using Stack| GFG | [Problem](https://www.geeksforgeeks.org/problems/queue-using-stack/1?source=explore)| ✅ |
 
 
 
