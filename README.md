@@ -619,7 +619,7 @@
 | Day 462| 2026-12-5|Cnt Increasing Subarray| GFG | [Problem](https://www.geeksforgeeks.org/problems/count-increasing-subarrays5301/1)| ✅ |
 | Day 463| 2026-12-6|Queue Using Stack| GFG | [Problem](https://www.geeksforgeeks.org/problems/queue-using-stack/1)| ✅ |
 | Day 464| 2026-12-7|Building w Sunlight| GFG | [Problem](https://www.geeksforgeeks.org/problems/buildings-receiving-sunlight3032/1)| ✅ |
-
+| Day 465| 2026-12-8|Delete n Node| GFG | [Problem](https://www.geeksforgeeks.org/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/1)| ✅ |
 
 
 
