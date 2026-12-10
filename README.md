@@ -620,8 +620,8 @@
 | Day 463| 2026-12-6|Queue Using Stack| GFG | [Problem](https://www.geeksforgeeks.org/problems/queue-using-stack/1)| ✅ |
 | Day 464| 2026-12-7|Building w Sunlight| GFG | [Problem](https://www.geeksforgeeks.org/problems/buildings-receiving-sunlight3032/1)| ✅ |
 | Day 465| 2026-12-8|Delete n Node| GFG | [Problem](https://www.geeksforgeeks.org/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/1)| ✅ |
-| Day 466| 2026-12-9|Cnt Bits| GFG | [Problem](https://www.geeksforgeeks.org/problems/set-bits0143/1?source=explore)| ✅ |
-
+| Day 466| 2026-12-9|Cnt Bits| GFG | [Problem](https://www.geeksforgeeks.org/problems/set-bits0143/1)| ✅ |
+| Day 467| 2026-12-10|Power of 2| GFG | [Problem](https://www.geeksforgeeks.org/problems/power-of-2-1587115620/1)| ✅ |
 
 
 
