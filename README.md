@@ -622,7 +622,7 @@
 | Day 465| 2026-12-8|Delete n Node| GFG | [Problem](https://www.geeksforgeeks.org/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/1)| ✅ |
 | Day 466| 2026-12-9|Cnt Bits| GFG | [Problem](https://www.geeksforgeeks.org/problems/set-bits0143/1)| ✅ |
 | Day 467| 2026-12-10|Power of 2| GFG | [Problem](https://www.geeksforgeeks.org/problems/power-of-2-1587115620/1)| ✅ |
-
+| Day 468| 2026-12-11|Elements in Range| GFG | [Problem](https://www.geeksforgeeks.org/problems/elements-in-the-range2834/1?source=explore)| ✅ |
 
 
 
