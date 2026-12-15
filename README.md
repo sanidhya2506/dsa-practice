@@ -625,8 +625,8 @@
 | Day 468| 2026-12-11|Elements in Range| GFG | [Problem](https://www.geeksforgeeks.org/problems/elements-in-the-range2834/1?source=explore)| ✅ |
 | Day 469| 2026-12-12|N digit Number| GFG | [Problem](https://www.geeksforgeeks.org/problems/n-digit-numbers-with-digits-in-increasing-order5903/1)| ✅ |
 | Day 470| 2026-12-13|Anagram Break| GFG | [Problem](https://www.geeksforgeeks.org/problems/anagram-of-string/1)| ✅ |
-| Day 471| 2026-12-14|Square Root| GFG | [Problem](https://www.geeksforgeeks.org/problems/square-root/1?source=explore)| ✅ |
-
+| Day 471| 2026-12-14|Square Root| GFG | [Problem](https://www.geeksforgeeks.org/problems/square-root/1)| ✅ |
+| Day 472| 2026-12-15|Max width| GFG | [Problem](https://www.geeksforgeeks.org/problems/maximum-width-of-tree/1)| ✅ |
 
 
 
