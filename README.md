@@ -628,7 +628,7 @@
 | Day 471| 2026-12-14|Square Root| GFG | [Problem](https://www.geeksforgeeks.org/problems/square-root/1)| ✅ |
 | Day 472| 2026-12-15|Max width| GFG | [Problem](https://www.geeksforgeeks.org/problems/maximum-width-of-tree/1)| ✅ |
 | Day 473| 2026-12-16|Max of min | GFG | [Problem](https://www.geeksforgeeks.org/problems/maximum-of-minimum-for-every-window-size3453/1)| ✅ |
-
+| Day 474| 2026-12-17|Check for 4 Sum | GFG | [Problem](https://www.geeksforgeeks.org/problems/four-elements2452/1)| ✅ |
 
 
 
