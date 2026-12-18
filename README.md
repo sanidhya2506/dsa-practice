@@ -629,7 +629,7 @@
 | Day 472| 2026-12-15|Max width| GFG | [Problem](https://www.geeksforgeeks.org/problems/maximum-width-of-tree/1)| ✅ |
 | Day 473| 2026-12-16|Max of min | GFG | [Problem](https://www.geeksforgeeks.org/problems/maximum-of-minimum-for-every-window-size3453/1)| ✅ |
 | Day 474| 2026-12-17|Check for 4 Sum | GFG | [Problem](https://www.geeksforgeeks.org/problems/four-elements2452/1)| ✅ |
-
+| Day 475| 2026-12-18|Max Heap| GFG | [Problem](https://www.geeksforgeeks.org/problems/does-array-represent-heap4345/1)| ✅ |
 
 
 
