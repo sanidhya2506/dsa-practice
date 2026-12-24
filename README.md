@@ -635,7 +635,7 @@
 | Day 478| 2026-12-21|Uncommon Char| GFG | [Problem](https://www.geeksforgeeks.org/problems/uncommon-characters4932/1)| ✅ |
 | Day 479| 2026-12-22|Distinct Digit| GFG | [Problem](https://www.geeksforgeeks.org/problems/unique-numbers3019/1)| ✅ |
 | Day 480| 2026-12-23|Binary Number| GFG | [Problem](https://www.geeksforgeeks.org/problems/is-binary-number-multiple-of-30654/1)| ✅ |
-
+| Day 481| 2026-12-24|Sort by Decreasing Frequency| GFG | [Problem](https://www.geeksforgeeks.org/problems/sorting-elements-of-an-array-by-frequency-1587115621/1)| ✅ |
 
 
 
