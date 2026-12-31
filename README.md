@@ -641,8 +641,8 @@
 | Day 484| 2026-12-27|Min Edge btw Two Vertices| GFG | [Problem](https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1)| ✅ |
 | Day 485| 2026-12-28|Graph Vertices| GFG | [Problem](https://www.geeksforgeeks.org/problems/graph-and-vertices/1?source=explore)| ✅ |
 | Day 486| 2026-12-29|Kth Spiral Matrix| GFG | [Problem](https://www.geeksforgeeks.org/problems/find-nth-element-of-spiral-matrix/1)| ✅ |
-| Day 487| 2026-12-30|Binary Heap| GFG | [Problem](http://geeksforgeeks.org/problems/operations-on-binary-min-heap/1?source=explore)| ✅ |
-
+| Day 487| 2026-12-30|Binary Heap| GFG | [Problem](http://geeksforgeeks.org/problems/operations-on-binary-min-heap/1)| ✅ |
+| Day 488| 2026-12-31|Adj List to Matrix| GFG | [Problem](http://geeksforgeeks.org/problems/convert-adjacency-list-to-adjacency-matrix/1)| ✅ |
 
 
 
