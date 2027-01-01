@@ -643,6 +643,7 @@
 | Day 486| 2026-12-29|Kth Spiral Matrix| GFG | [Problem](https://www.geeksforgeeks.org/problems/find-nth-element-of-spiral-matrix/1)| ✅ |
 | Day 487| 2026-12-30|Binary Heap| GFG | [Problem](http://geeksforgeeks.org/problems/operations-on-binary-min-heap/1)| ✅ |
 | Day 488| 2026-12-31|Adj List to Matrix| GFG | [Problem](http://geeksforgeeks.org/problems/convert-adjacency-list-to-adjacency-matrix/1)| ✅ |
+| Day 489| 2027-1-1|Fibonacci| GFG | [Problem](https://www.geeksforgeeks.org/problems/fibonacci-series-up-to-nth-term/1)| ✅ |
 
 
 
