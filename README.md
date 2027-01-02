@@ -644,7 +644,7 @@
 | Day 487| 2026-12-30|Binary Heap| GFG | [Problem](http://geeksforgeeks.org/problems/operations-on-binary-min-heap/1)| ✅ |
 | Day 488| 2026-12-31|Adj List to Matrix| GFG | [Problem](http://geeksforgeeks.org/problems/convert-adjacency-list-to-adjacency-matrix/1)| ✅ |
 | Day 489| 2027-1-1|Fibonacci| GFG | [Problem](https://www.geeksforgeeks.org/problems/fibonacci-series-up-to-nth-term/1)| ✅ |
-
+| Day 490| 2027-1-2|Bracket Number| GFG | [Problem](https://www.geeksforgeeks.org/problems/print-bracket-number4058/1)| ✅ |
 
 
 
